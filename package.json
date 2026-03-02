@@ -1,0 +1,52 @@
+{
+  "name": "korean-financial-calculators",
+  "version": "1.0.0",
+  "description": "Pure TypeScript Korean financial calculators — net salary, hourly wage, severance pay, loan interest, weekly holiday pay (2026 rates)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "korean",
+    "financial",
+    "calculator",
+    "salary",
+    "tax",
+    "insurance",
+    "severance",
+    "loan",
+    "hourly-wage",
+    "weekly-holiday-pay",
+    "4대보험",
+    "연봉",
+    "실수령액",
+    "퇴직금",
+    "시급",
+    "주휴수당",
+    "대출이자"
+  ],
+  "author": "kkb-98",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kkb-98/korean-financial-calculators"
+  },
+  "homepage": "https://t2value.com",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
